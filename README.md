@@ -31,7 +31,8 @@ I used SQL to explore and analyse the data, and Excel to create an interactive d
 
 ## Dashboard Preview
 
-![Jewellery Sales Dashboard]
+<img width="1669" height="631" alt="Jewellery Dashboard" src="https://github.com/user-attachments/assets/322e1a1f-4e6d-4e38-b5aa-6822b3d50054" />
+
 
 ## Analysis Performed
 
