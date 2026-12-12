@@ -31,7 +31,7 @@ I used SQL to explore and analyse the data, and Excel to create an interactive d
 
 ## Dashboard Preview
 
-![Jewellery Sales Dashboard](Excel-Dashboard/Dashboard_Screenshot.png)
+![Jewellery Sales Dashboard]
 
 ## Analysis Performed
 
