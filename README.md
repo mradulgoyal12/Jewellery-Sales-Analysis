@@ -1,26 +1,56 @@
-# Business Insights – Jewellery Sales Analysis
+# Jewellery Sales Analysis | SQL & Excel
 
-## Project Findings
+## Project Overview
 
-This section presents the key findings from the jewellery sales analysis using SQL and Microsoft Excel.
+This is a sales data analysis project where I worked with jewellery sales data using Microsoft SQL Server and Microsoft Excel.
 
-### Areas Analysed
+I used SQL to explore and analyse the data, and Excel to create an interactive dashboard to understand sales performance, revenue trends and product profitability.
 
-1. Revenue performance across different countries.
-2. Monthly revenue trends.
-3. Revenue contribution by sales channel.
-4. Profitability across product categories.
-5. Top 10 products based on revenue.
-6. Overall revenue, profit, order count and profit margin.
+## Tools Used
 
-### Business Recommendations
+- Microsoft SQL Server (SSMS)
+- Microsoft Excel
 
-- Monitor monthly revenue trends to identify changes in sales performance.
-- Evaluate country-wise sales to identify strong and weak markets.
-- Compare sales channels to understand their contribution to revenue.
-- Focus on product categories that generate higher profits.
-- Review top-performing products to support inventory and sales planning.
+## Project Objectives
 
-### Conclusion
+- Analyse overall revenue and profit.
+- Understand monthly revenue trends.
+- Compare revenue across different countries.
+- Analyse sales performance across different channels.
+- Identify the most profitable product categories.
+- Find the top 10 products based on revenue.
 
-The analysis helps transform jewellery sales data into meaningful business insights and supports data-driven decision-making.
+## Key Performance Indicators
+
+| Metric | Value |
+|---|---:|
+| Total Revenue | $116,551.75 |
+| Total Profit | $50,331.75 |
+| Distinct Total Orders | 92 |
+| Profit Margin | 43.18% |
+
+## Dashboard Preview
+
+![Jewellery Sales Dashboard](Excel-Dashboard/Dashboard_Screenshot.png)
+
+## Analysis Performed
+
+- Revenue by Country
+- Monthly Revenue Trend
+- Revenue by Sales Channel
+- Profit by Product Category
+- Top 10 Products by Revenue
+- Interactive filters for Country, Sales Channel and Category
+
+## Project Structure
+
+- `Dataset.zip` – Original jewellery sales dataset.
+- `Excel Dashboard.zip` – Excel workbook and dashboard screenshot.
+- `Sql Queries.zip` – SQL analysis queries.
+- `Insights/` – Business insights based on dashboard findings.
+
+## Key Learnings
+
+Through this project, I practised writing SQL queries, analysing sales data, creating Pivot Tables, building charts and developing an interactive Excel dashboard.
+
+This project helped me understand how SQL and Excel can be used together to analyse data and present useful findings.
